@@ -36,7 +36,7 @@ func main() {
 		}
 	}
 
-	// Вывод исходной матрицы
+	// Вывод исходной матрицы 
 	fmt.Println("\nИсходный массив:")
 	for _, row := range matrix {
 		for _, val := range row {
